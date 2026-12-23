@@ -3,29 +3,49 @@
 <!-- Start HTML tag, declare language English -->
 <html lang="en"> 
 <head>
-    <meta charset="UTF-8">                                                    <!-- Use UTF-8 Charset encoding -->
+    <meta charset="UTF-8">     
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">    <!-- Fit the page to phone screens -->                                               <!-- Use UTF-8 Charset encoding -->
     <meta description="starter page for Hunter College MMEDPL150 course">     <!-- Description for search engines -->
     <meta keywords="Hunter College, MEDPL150, web development, emgardiner99"> <!-- Keywords for search engines -->
-    <title>emgardiner99 MEDPL150</title>
+    <title>emgardiner99 / MEDPL150</title>
+    <link rel="stylesheet" href="style.css">                                  <!-- Reference my style sheet -->
 </head>
 <body>
-    <h1>This is my first webpage for MEDPL150!</h1>
-    <p>My name is Eric (@emgardiner99), and I am learning web development.</p>
+    <header class="sign">
+        <nav>
+            <a href="index.html" class="current">Home</a>
+            <a href="work.html">Work</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <h1>This is my first webpage for MEDPL150!</h1>
+        <p>My name is Eric (@emgardiner99), and I am learning web development.</p>
+    </header>
+ 
+    <main>
+        <section class="statement">
+            <h2>About Me</h2>
+            <p>I am a student at <strong>Hunter College</strong>, The City University of New York, majoring in <em>Computer Science</em>,
+                minoring in <em>Mathematics</em>, and am a candidate for a certificate in <em>Business Studies</em>.</p>
+            <img class="logo" src="https://www.hunter.cuny.edu/assets/hunter-cuny-logo.v2.svg" alt="Logo of Hunter College">
+            <h3>My Creative Statement</h3>
+            <p>Eric Gardiner, creative mind from Brooklyn, NY, living on Long Island. As an aspiring data scientist with an interest in media, I enjoy using technology to highlight the unique reality and individual personalities that exist all around us. I enjoy using video as a method of storytelling, and embrace the benefits that technology may bring to one on an individual level. With passions for film photography, cinematography, and overall technological innovation, I am committed to harboring unique methods to show the world my own personality.</p>
+                            <p class="date">Written 9/1/2026</p>
+            <a class="button" href="work.html">See my work here!</a>
+        </section>
 
-    <h2>About Me</h2>
-    <p>I am a student at <strong></strong>Hunter College</strong>, The City University of New York, majoring in <em>Computer Science</em>, 
-        minoring in <em>Mathematics</em>, and am a candidate for a certificate in <em>Business Studies</em>.</p>
-    
+        <section>
 
-    <img src="https://www.hunter.cuny.edu/assets/hunter-cuny-logo.v2.svg" alt="Logo of Hunter College">
+        </section>
 
-    <h2>My Creative Statement</h2>
-    <p> Eric Gardiner, creative mind from Brooklyn, NY, living on Long Island. As an aspiring data scientist with an interest in media, I enjoy using technology to highlight the unique reality and individual personalities that exist all around us. I enjoy using video as a method of storytelling, and embrace the benefits that technology may bring to one on an individual level. With passions for film photography, cinematography, and overall technological innovation, I am committed to harboring unique methods to show the world my own personality. (Written 9/1/2026).</p>
+        <section id="contact">
+            <h2>Contact Information</h2>
+            <p>Email: <a href="mailto:ERIC.GARDINER64@stu-mail.hunter.cuny.edu">ERIC.GARDINER64@stu-mail.hunter.cuny.edu</a></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/emgardiner99">emgardiner99</a></p>
+        </section>
+    </main>
 
-    <p><a href="work.html">See my work here!</a></p>
-    
-    <h3>Contact Information</h3>
-    <p>Email: <a href="mailto:emgardiner99@gmail.com">emgardiner99@gmail.com</a>
-    <p></p>LinkedIn: <a href="https://www.linkedin.com/in/emgardiner99">emgardiner99</a></p>
+    <footer>
+        <p>Eric Gardiner, MEDPL150, Hunter College</p>
+    </footer>
 </body>
 </html>

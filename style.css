@@ -1,0 +1,213 @@
+/* Styles for index.html, work.html and reading.html.
+   Look: a New York station sign. Black band, thin white line, big Helvetica,
+   and the orange of the work lights in my Last Train story. */
+
+/* ---------- Whole page ---------- */
+body {
+  margin: 0;
+  background-color: #ffffff;
+  color: #1a1a1a;                 /* 17.4:1 on white */
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 32px;
+  margin: 0 0 16px;
+}
+
+h3 {
+  font-size: 24px;
+  margin: 0 0 8px;
+}
+
+p {
+  margin: 0 0 16px;
+  max-width: 62ch;                /* keeps lines a comfortable length */
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------- Links ---------- */
+a {
+  color: #b03a00;                 /* 6.1:1 on white */
+}
+
+a:hover {
+  color: #1a1a1a;
+}
+
+a:focus-visible {
+  outline: 3px solid #ff9a3d;
+  outline-offset: 3px;
+}
+
+/* ---------- Black sign at the top ---------- */
+.sign {
+  background-color: #111111;
+  color: #ffffff;                 /* 18.9:1 on the black */
+  padding: 14px max(24px, calc((100% - 1040px) / 2)) 40px;   /* lines up with main */
+}
+
+.sign nav {
+  border-top: 3px solid #ffffff;
+  padding-top: 14px;
+  margin-bottom: 72px;
+}
+
+.sign nav a {
+  display: inline-block;
+  padding: 4px 0;
+  margin-right: 24px;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.sign nav a:hover,
+.sign nav a.current {
+  color: #ff9a3d;                 /* 8.9:1 on the black */
+}
+
+.sign h1 {
+  font-size: clamp(44px, 9vw, 104px);   /* smaller on phones, bigger on desktops */
+  margin: 0 0 12px;
+}
+
+.sign p {
+  font-size: 20px;
+  margin: 0;
+}
+
+/* ---------- Page sections ---------- */
+main {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+section {
+  padding: 56px 0;
+  border-bottom: 1px solid #cccccc;
+}
+
+section:last-child {
+  border-bottom: none;
+}
+
+.statement p:not(.date) {
+  font-size: 24px;
+  line-height: 1.5;
+  max-width: 40em;
+}
+
+.date {
+  font-size: 16px;
+  color: #595959;                 /* 7:1 on white */
+}
+
+.logo {
+  width: 220px;
+  margin-top: 24px;
+}
+
+.button {
+  display: inline-block;
+  background-color: #111111;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 12px 20px;
+}
+
+.button:hover {
+  background-color: #b03a00;
+  color: #ffffff;                 /* 6.1:1 on the orange */
+}
+
+/* ---------- Work page ---------- */
+.feature {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+}
+
+/* two images side by side */
+.pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.gallery + h3 {
+  margin-top: 40px;
+}
+
+figure {
+  margin: 0;
+}
+
+figcaption {
+  font-size: 16px;
+  color: #595959;
+  padding-top: 8px;
+}
+
+.eye {
+  width: 100%;
+  max-width: 520px;
+}
+
+/* ---------- Reading page ---------- */
+.contents {
+  margin: 0;
+  padding: 40px 0 0 20px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+ol {
+  margin: 0 0 16px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background-color: #111111;
+  color: #ffffff;
+  padding: 24px max(24px, calc((100% - 1040px) / 2));
+}
+
+footer p {
+  margin: 0;
+  font-size: 16px;
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 700px) {
+  .sign nav { margin-bottom: 48px; }
+  .sign nav a { margin-right: 14px; }
+  section { padding: 40px 0; }
+  .statement p:not(.date) { font-size: 20px; }
+  .feature { grid-template-columns: 1fr; gap: 24px; }
+  .gallery, .pair { grid-template-columns: 1fr; }
+}
